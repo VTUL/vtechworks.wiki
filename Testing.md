@@ -4,7 +4,9 @@
 
 * Restricted item - an item whose metadata is public, but which has one or more files that can only be viewed on the Virginia Tech campus
 
-* Withdrawn item - an item not visible to anyone but administrators
+* Withdrawn item - a deleted item, in theory restorable, not visible to anyone but administrators
 
 * Private item - 
+
+
 
