@@ -1,1 +1,0 @@
-# This page lists all configuration settings for VTechWorks
