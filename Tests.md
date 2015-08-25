@@ -1,4 +1,4 @@
-### This page lists tests to run on new releases of VTechWorks. 
+### This page lists tests to run on new release candidates of VTechWorks
 See also the DSpace "Testathon" pages for tests to run on particular versions of DSpace: https://wiki.duraspace.org/display/DSPACE/Testathon 
 
 # Definitions 
