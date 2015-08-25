@@ -1,6 +1,7 @@
 # This page lists all configuration settings and theme customizations for VTechWorks versions 3 & 4 
-We will evaluate these to see if we can recreate them
+We will evaluate these to see if we can recreate them. We will also probably split this page up into two separate pages later, one for system configurations (such as the added filters to the Advanced search) and one for theme customizations (such as new links on the home page). 
 
+* Email text in /config/email 
 * Remove Authors facets from front page
 * Added extra filters for Advanced Search 
 * Add direct link to Advanced Search on home page
