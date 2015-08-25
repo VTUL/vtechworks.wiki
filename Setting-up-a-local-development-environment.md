@@ -1,5 +1,5 @@
 # Instructions for setting up a Local Development Environment (LDE) for VTechWorks
-July 2015
+
 
 ## Purpose
 To quote Rachel Andrew's article ["A Simple Workflow from Development to Deployment"](http://www.smashingmagazine.com/2015/07/09/development-to-deployment-workflow/), "When designing and developing your website, you should try to match the live web server as much as possible. This should include ensuring that paths from root don’t change between local and live versions, and that [modules] and permissions are the same in both places. This approach will reduce the possibility of something going wrong as you push the site live. It should also enable you to come back to a site to make changes and updates and know that you can then deploy those changes without breaking the running site. A good local development environment saves you time and stress. It gives you a place to test things out."
