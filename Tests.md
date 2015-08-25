@@ -1,4 +1,5 @@
-### This page lists tests to run on new releases of VTechWorks. See also the DSpace "Testathon" pages for particular versions: https://wiki.duraspace.org/display/DSPACE/Testathon 
+### This page lists tests to run on new releases of VTechWorks. 
+See also the DSpace "Testathon" pages for tests to run on particular versions of DSpace: https://wiki.duraspace.org/display/DSPACE/Testathon 
 
 # Definitions 
 See also DSpace Item State Definitions at https://wiki.duraspace.org/display/DSDOC5x/DSpace+Item+State+Definitions 
