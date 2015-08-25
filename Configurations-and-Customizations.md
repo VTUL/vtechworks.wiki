@@ -7,3 +7,4 @@ We will evaluate these to see if we can recreate them. We will also probably spl
 * Add direct link to Advanced Search on home page
 * Add link to off-campus sign-in on front page 
 * Embed instruction video on front page
+* Two versions of SWORD - v1.3 to support BioMed Central deposits, v2 because it's newer (Tomcat configuration)
