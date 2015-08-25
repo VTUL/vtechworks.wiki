@@ -8,3 +8,5 @@ We will evaluate these to see if we can recreate them. We will also probably spl
 * Add link to off-campus sign-in on front page 
 * Embed instruction video on front page
 * Two versions of SWORD - v1.3 to support BioMed Central deposits, v2 because it's newer (Tomcat configuration)
+
+Please see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Redmine wiki, https://redmine.lib.vt.edu/projects/vtechworks-projects/wiki.
