@@ -1,1 +1,1 @@
-Welcome to the vtechworks wiki!
+Welcome to the VTechWorks Wiki! Use these pages to document anything about the VTechWorks codebase that a developer would need to know. The goal is to create documentation here that any new developer could use to support VTechWorks. 
