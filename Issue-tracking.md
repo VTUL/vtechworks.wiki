@@ -21,6 +21,8 @@ Report issues related to how VTechWorks functions or looks using the [GitHub iss
 * enhancement - Use the "enhancement" label to feature requests, interface requests, and requests for new modules or functions. 
 * question - Use the "question" label if you have a question. This can also be applied to issues that have generated long comment threads which need to be resolved. 
 * revisit later - Use the "revisit later" label for all issues that are not in the current sprint. Issues with this label will be evaluated at the next sprint planning meeting. Issues with this label are part of the product backlog.
+* support - Use the "support" label for routine requests that are neither bug reports nor feature requests, such as changing the permissions for a particular account. 
+* wontfix - Use the "wontfix" label when you have determined that a bug is not really a bug (because, for instance, it results from user error) or when the product owner in consultation with the team and with users has decided that a requested feature is not desirable.
  
 
 #### Milestones
