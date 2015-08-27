@@ -6,7 +6,7 @@ See also DSpace Item State Definitions at https://wiki.duraspace.org/display/DSD
 
 * Embargoed item - an item whose metadata is public, but which has one or more files that will not be released for public view until a particular time.  
 
-Note that this differs from the definition of embargoed ETDs outside of VTechWorks. Neither the metadata or files of embargoed ETDs are viewable. Most embargoed ETDs have not been loaded to VTechWorks. The few embargoed ETDs in VTechWorks are in withdrawn status. (see below).
+Note that this differs from the definition of embargoed ETDs used by the Graduate School and ETD-db. Neither the metadata or files of embargoed ETDs are viewable. Most embargoed ETDs have not been loaded to VTechWorks. The few embargoed ETDs in VTechWorks are in withdrawn status. (see below).
 
 * Restricted item - an item whose metadata is public, but which has one or more files that can only be viewed on the Virginia Tech campus
 
