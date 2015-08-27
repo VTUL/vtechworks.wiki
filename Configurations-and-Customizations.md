@@ -52,4 +52,6 @@ Display HTML articles inline for VT news collection
 Display images inline for 4/16 collection
 Various customizations for computer science technical reports collection
 
+# **Configuration differences between VTechWorks versions 3 & 4 **
+
 
