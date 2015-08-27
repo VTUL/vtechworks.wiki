@@ -14,43 +14,42 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 Partial list of VTechWorks customizations
 
 
-Present May 20, 2015
-Customization to force smaller thumbnail width in Mirage theme
-Allow all users to see statistics
-IP Authentication configuration for campus users, including the VPN address range
-Configuration - send locked item request to Gail McMillan
-Theme customization - Nathan’s contact information
-Theme customization - header/footer/logo/links
-Video playback
-Configuration - customized discovery search
-    remove author from homepage, add content-type facet browser after search,etc.
-Subtitle/caption support (only in use by 1 video at present)
-Theme - force Advanced Search link to appear even when Discovery search is enabled
-Configuration - creative commons licenses
-theme - left justify text in full item 
-theme - customized favicon
-configuration - change most appearances of “DSpace” to “VTechWorks”
-theme - minor customizations to Mirage theme
-PDF Thumbnail filter (a better filter is included with DSpace 5; may require ITS support to install)
-theme/configuration - display collection counts in theme
-configuration - enable item level versioning
-Emails - customized email text
-Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
-Some customizations/configurations for LOCKSS/MetaArchive operation
-OAI configuration
-LOCKSS manifest file
-Configuration - allow more simultaneous database connections
-Configuration - metadata registry changes (should stay in place with upgrade)
-Configuration - filetype registry changes (should stay in place with upgrade)
-
+* Present May 20, 2015
+* Customization to force smaller thumbnail width in Mirage theme
+* Allow all users to see statistics
+* IP Authentication configuration for campus users, including the VPN address range
+* Configuration - send locked item request to Gail McMillan
+* Theme customization - Nathan’s contact information
+* Theme customization - header/footer/logo/links
+* Video playback
+* Configuration - customized discovery search
+*     remove author from homepage, add content-type facet browser after search,etc.
+* Subtitle/caption support (only in use by 1 video at present)
+* Theme - force Advanced Search link to appear even when Discovery search is enabled
+* Configuration - creative commons licenses
+* theme - left justify text in full item 
+* theme - customized favicon
+* configuration - change most appearances of “DSpace” to “VTechWorks”
+* theme - minor customizations to Mirage theme
+* PDF Thumbnail filter (a better filter is included with DSpace 5; may require ITS support to install)
+* theme/configuration - display collection counts in theme
+* configuration - enable item level versioning
+* Emails - customized email text
+* Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
+* Some customizations/configurations for LOCKSS/MetaArchive operation
+* OAI configuration
+* LOCKSS manifest file
+* Configuration - allow more simultaneous database connections
+* Configuration - metadata registry changes (should stay in place with upgrade)
+* Configuration - filetype registry changes (should stay in place with upgrade)
+ 
 Implemented previously but not present May 20, 2015
-
-Theme like old Virginia Tech website
- Expandable communities/collections list
-Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
-Display HTML articles inline for VT news collection
-Display images inline for 4/16 collection
-Various customizations for computer science technical reports collection
+* Theme like old Virginia Tech website
+* Expandable communities/collections list
+* Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
+* Display HTML articles inline for VT news collection
+* Display images inline for 4/16 collection
+* Various customizations for computer science technical reports collection
 
 ### Configuration differences between vtlibans_dspace_4.x and vtlibans_dspace_5.x
 
