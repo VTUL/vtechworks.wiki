@@ -52,6 +52,7 @@ Display HTML articles inline for VT news collection
 Display images inline for 4/16 collection
 Various customizations for computer science technical reports collection
 
-### Configuration differences between VTechWorks versions 3 & 4
+### Configuration differences between vtlibans_dspace_4.x and vtlibans_dspace_5.x
+
 
 
