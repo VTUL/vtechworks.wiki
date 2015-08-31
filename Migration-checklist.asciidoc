@@ -1,0 +1,21 @@
+- [ ] Initialize discovery index ```/dspace/bin/dspace index-discovery -b```
+- [x] Initialize OAI-PMH index ```/dspace/bin/dspace oai import -o -c```
+- [x] Copy log files from production servera
+      - [x] Rebuild DSpace "old" stats with copied log files (not referring to solr; old log stats)
+- [x] Transfer SOLR stats
+- [x] index authors for ORCID authority control feature ```/dspace/bin/dspace index-authority``` (currently running 8/24 - takes a long time - started 8/23)
+- [x] Add crontab (see https://git.it.vt.edu/it-services/vtlibans_dspace/commit/ef38b39ac2ca2d6fd120755518459587a441b46e for Duraspace default)
+- [ ] Check that all existing cron jobs are working (check the crontab for the dspace user to find the scheduled times for these tasks)
+    - [ ] ETD Ingest Script
+    - [ ] ETD Withheld Importer 
+    - [ ] OAI Importer
+    - [x] Discovery Index 
+    - [x] Discovery Optimize
+    - [x] Statistics Optimize
+    - [x] Statistics Remove Spiders
+    - [x] Administration Curation Queue Runner
+    - [x] Media filters
+    - [x] Send subscription e-mails
+    - [x] Turn on thumbnail generator
+    - [x] Enable versioning (this is already enabled, but must be an admin to see it)
+- [ ] If IP address will change, save a copy of config.dct file, run Simple Setup on the new server and send the sitebnld to hdladmin@cnri.reston.va.us [instructions](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-TheHandleServer) 
