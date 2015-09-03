@@ -1,5 +1,6 @@
 ### This page lists theme customizations that are *not* configurations
-Configurations = DSpace assumes the code will be changed and provides support for the change
+Configurations = DSpace assumes the code will be changed and provides support for the change 
+
 Customizations = DSpace does not assume the code will be changed
 
 Consult https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2 for the location of local theme customizations
