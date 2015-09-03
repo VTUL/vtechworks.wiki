@@ -59,6 +59,7 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 ######[Diff]
 1. /api/discovery.xml (_Significant differences between 5.x version and 4.x version, configurations for discovery, 5.x versions lacked lots of search filters_)
 2. /api/discovery-solr.xml (_5.x version added "MultiFormatDateParser" in this configuration file_)
+3. /api/identifier-service.xml (_EZID properties are differerent between 5.x and 4.x version_)
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 ######[New]
