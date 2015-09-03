@@ -6,6 +6,8 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 
 1. All files in /config/email/ -- configures texts of emails to users  
 
+2. Files in /config/crosswalks/
+
 
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
