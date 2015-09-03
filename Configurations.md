@@ -5,6 +5,7 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 #### Files in the /dspace/config folder that changed from 4.x to 5.x 
 
 ##### All files in /config/email/ -- configures texts of emails to users  
+1. [Diff] /bte_batch_import_error (_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
 
 ##### Files in /config/crosswalks/
 1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
@@ -14,8 +15,8 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 5. [New] /oai/XOAIConfiguration.xsd (_5.x version: new added_)
 6. [New] /DIM2EZID.xsl (_5.x version: new added, converts metadata from DSpace Intermediat Format (DIM) into
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
-7. [Diff] /google-metadata.properties (_5.x version: change "google.citation_authors" to "google.citation_author"_)
-8. [Diff] /xhtml-head-item.properties (_5.x version: schema declaration change, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
+7. [Diff] /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
+8. [Diff] /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
 
 
 
