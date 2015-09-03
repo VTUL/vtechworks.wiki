@@ -11,23 +11,23 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 2. 1) /change_password; 2) /export_error; 3) /export_success; 4) /register; 5) submit_archive; 6) \submit_reject; 7) /submit_task; 8) /subscription; 9) /suggest (_content differences between 5.x and 4.x_)
 
 ##### Files in /config/crosswalks/
-[New]
+######[New]
 1. /oai/metadataFormats/junii2.xsl (_5.x version: new added file, specifies values for metadata field_)
 2. /oai/XOAIConfiguration.xsd (_5.x version: new added file_)
 3. /DIM2EZID.xsl (_5.x version: new added file, converts metadata from DSpace Intermediat Format (DIM) into
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
 
-[Diff]
+######[Diff]
 4. /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
 5. /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
 6. /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
 7. /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
 
-[Del]
+######[Del]
 8. /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
 
 ##### Files in /config/modules/
-[New]
+######[New]
 1. /rdf (_5.x version: new added folder,metadata rdf mapping_)
 2. /rdf.cfg (_5.x version: new added file, config SPARQL endpoint, RDF conversion, etc._)
 3. /altmetrics.cfg (_5.x version: new added file, impact metrics display configurations_)
@@ -36,14 +36,14 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 6. /google-analytics.cfg (_5.x version: new added file, used to config google statistics_)
 7. /solrauthority.cfg (_5.x version: new added file, solr authority configuration, but this configuration is not enabled yet_)
 
-[Diff]
+######[Diff]
 8. /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
 9. /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
 10. /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
 11. /usage-statistics.cfg (_configuration differences for "authorization.admin.usage", 5.x version is "true" while 4.x version is "false"_)
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
-[New]
+######[New]
 1. Batch import  (/aspects/Administrative)
 2. Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
 3. Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/) 
