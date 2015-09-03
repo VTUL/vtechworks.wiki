@@ -44,8 +44,13 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 
 ##### Files in /config/registries/
 ######[New]
+1. /eperson-types.xml (_5.x version: new added file, add eperson metadata_)
 
 ######[Diff]
+2. /dublin-core-types.xml (_Initial contents for Dublin Core type registry configuration, 5.x version added "dc.provenance" and "dc.rights"_)
+
+##### Files in /config/spiders/
+######[New]
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 ######[New]
