@@ -5,6 +5,7 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 #### Files in the /dspace/config folder that changed from 4.x to 5.x 
 ######[Diff]
 1. /dspace.cfg (_configuration differences between 5.x and 4.x. differences: assetstore, media filter and format filter, XSLTDisseminationCrosswalk, DSpaceAIPDisseminator, DSpaceMETSDisseminator, DSpaceAIPIngester, DSpaceMETSIngester, "event.dispatcher.default.consumers", doi, rdf, authority consumer, ORCID authority control, Mirage2 theme, "xmlui.bundle.upload", "xmlui.google.analytics.key", "request.item.helpdesk.override"_)
+2. /input-forms.xml (_hints for metadata fields input slightly different. differences: "dc.contributor.author", "dc.title.alternative", "dc.date.issued", "dc.identifier", "dc.language.iso", "dc.subject", "dc.description.abstract", "dc.description.sponsorship", "dc.contributor.author", "" _)
 
 ##### Files in /config/email/ -- configures texts of emails to users  
 ######[Diff]
