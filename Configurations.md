@@ -10,9 +10,9 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 2. [Diff] 1) /change_password; 2) /export_error; 3) /export_success; 4) /register; 5) submit_archive; 6) \submit_reject; 7) /submit_task; 8) /subscription; 9) /suggest (_content differences between 5.x and 4.x_)
 
 ##### Files in /config/crosswalks/
-1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
-2. [New] /oai/XOAIConfiguration.xsd (_5.x version: new added_)
-3. [New] /DIM2EZID.xsl (_5.x version: new added, converts metadata from DSpace Intermediat Format (DIM) into
+1. [New] /oai/metadataFormats/junii2.xsl (_5.x version: new added file, specifies values for metadata field_)
+2. [New] /oai/XOAIConfiguration.xsd (_5.x version: new added file_)
+3. [New] /DIM2EZID.xsl (_5.x version: new added file, converts metadata from DSpace Intermediat Format (DIM) into
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
 4. [Diff] /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
 5. [Diff] /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
@@ -21,7 +21,9 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 8. [Del] /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
 
 ##### Files in /config/modules/
-1. [New]
+1. [New] /rdf (_5.x version: new added folder,metadata rdf mapping _)
+2. [New] /altmetrics.cfg (_5.x version: new added file, impact metrics display configurations_)
+3. [New] /authentication-cas.cfg (_5.x version: new added file, CAS anthentication configurations_)
 
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
