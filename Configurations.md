@@ -88,3 +88,10 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 1. /aspects/Administrative (5.x version new added functionality: batch import)
 2. /aspects/ViewArtifacts/sitemap.xmap (5.x version new added functionality: item request and response)
 3. /dri2xhtml-alt/core/forms.xsl (5.x version: added conditions when to show Author-Lookup button in the form) 
+
+
+#### General Configurations 
+
+* Configuration - allow more simultaneous database connections
+* Configuration - metadata registry changes (should stay in place with upgrade)
+* Configuration - filetype registry changes (should stay in place with upgrade)
