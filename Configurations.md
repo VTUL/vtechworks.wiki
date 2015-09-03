@@ -42,6 +42,11 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 10. /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
 11. /usage-statistics.cfg (_configuration differences for "authorization.admin.usage", 5.x version is "true" while 4.x version is "false"_)
 
+##### Files in /config/registries/
+######[New]
+
+######[Diff]
+
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 ######[New]
 1. Batch import  (/aspects/Administrative)
