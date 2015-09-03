@@ -53,8 +53,8 @@ Implemented previously but not present May 20, 2015
 
 ### Configuration differences between vtlibans_dspace_4.x and vtlibans_dspace_5.x
 * xmlui - new functionality in dspace_5.x
-1. Batch import (dspace-xmlui/.../aspects/Administrative)
-2. Item request and response (dspace-xmlui/.../aspects/ViewArtifacts/sitemap.xmap)
-3. Added conditions when to show Author-Lookup button in the form (dspace-xmlui/.../webapp/thems/dri2xhtml-alt/core/)
+1 Batch import  (/aspects/Administrative)
+2 Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
+3 Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/)
 
 
