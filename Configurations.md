@@ -6,7 +6,7 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 
 ##### Files in /config/email/ -- configures texts of emails to users  
 ######[Diff]
-(_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
+#######(_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
 1. /bte_batch_import_error
 2. /bte_batch_import_success
 3. /doi_maintenance_error
