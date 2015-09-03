@@ -52,9 +52,9 @@ Implemented previously but not present May 20, 2015
 * Various customizations for computer science technical reports collection
 
 ### Configuration differences between vtlibans_dspace_4.x and vtlibans_dspace_5.x
-* xmlui - new functionality in dspace_5.x
-1 Batch import  (/aspects/Administrative)
-2 Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
-3 Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/)
+1. xmlui - new functionality in dspace_5.x
+* Batch import  (/aspects/Administrative)
+* Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
+* Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/)
 
 
