@@ -25,7 +25,7 @@ Updates from main DSpace repository will automatically be fed to VTUL/vtechworks
 Pull requests will, by default, be sent to the main DSpace repository. We will research if there is a way to change this default behavior.
 
 ### Possible multi-fork configuration
-We considered another possible configuration, but it is more complicated and would need testing:  
+We considered another possible configuration, the [Forking Workflow][Atlassian Git Workflow Explanations], but it is more complicated and would need testing:  
 VTUL/vtechworks is a fork of the main DSpace repository.   
 Each developer has a fork of VTUL/vtechworks and submits a pull request to it. 
 
@@ -40,3 +40,5 @@ Each developer has a fork of VTUL/vtechworks and submits a pull request to it.
 [Syncing a forked repository with an upstream] (https://help.github.com/articles/syncing-a-fork/)
 
 [5.2 Distributed Git - Contributing to a Project, Pro Git](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project)
+
+[Atlassian Git Workflow Explanations]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/ "Atlassian Git Workflow Explanations"
