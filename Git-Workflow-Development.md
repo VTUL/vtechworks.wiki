@@ -35,3 +35,5 @@ Each developer has a fork of VTUL/vtechworks and submits a pull request to it.
 [Atlassian Git Workflow Explanations](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/)
 
 [A successful Git Branching Model, (Gitflow description)](http://nvie.com/posts/a-successful-git-branching-model/)
+
+[Syncing a forked repository with an upstream] (https://help.github.com/articles/syncing-a-fork/)
