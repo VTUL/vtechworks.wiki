@@ -37,3 +37,5 @@ Each developer has a fork of VTUL/vtechworks and submits a pull request to it.
 [A successful Git Branching Model, (Gitflow description)](http://nvie.com/posts/a-successful-git-branching-model/)
 
 [Syncing a forked repository with an upstream] (https://help.github.com/articles/syncing-a-fork/)
+
+[5.2 Distributed Git - Contributing to a Project, Pro Git](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project)
