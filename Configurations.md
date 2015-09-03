@@ -84,7 +84,7 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 3. /api/identifier-service.xml (_EZID properties are differerent between 5.x and 4.x version_)
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
-######[New]
-1. Batch import  (/aspects/Administrative)
-2. Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
-3. Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/forms.xsl) 
+######[Diff]
+1. /aspects/Administrative (5.x version new added functionality: batch import)
+2. /aspects/ViewArtifacts/sitemap.xmap (5.x version new added functionality: Item request and response)
+3. /dri2xhtml-alt/core/forms.xsl (5.x version: added conditions when to show Author-Lookup button in the form) 
