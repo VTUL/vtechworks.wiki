@@ -12,6 +12,7 @@
 
 * Research and test options, such as copy vs fork in GitHub
 * Provide guidelines and documentation for branching vs simple commit
+* Jing Pu will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
 
 ### Current configuration
 VTUL/vtechworks is a copy of the main DSpace repository.  
