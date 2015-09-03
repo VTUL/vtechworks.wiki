@@ -1,0 +1,1 @@
+### This page lists theme customizations that are *not* configurations stored in /dspace/config. 
