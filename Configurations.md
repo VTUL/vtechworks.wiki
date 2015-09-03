@@ -87,4 +87,4 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 ######[New]
 1. Batch import  (/aspects/Administrative)
 2. Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
-3. Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/) 
+3. Added conditions when to show Author-Lookup button in the form  (/dri2xhtml-alt/core/forms.xsl) 
