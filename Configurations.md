@@ -29,11 +29,12 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 4. [New] /authentication-cas.cfg (_5.x version: new added file, CAS anthentication configurations_)
 5. [New] /disseminate-citation.cfg (_5.x verion: new added file, citation relevant configuration, but this configuration is not enabled yet_)
 6. [New] /google-analytics.cfg (_5.x version: new added file, used to config google statistics_)
+7. [New] /solrauthority.cfg (_5.x version: new added file, solr authority configuration, but this configuration is not enabled yet_)
 
-
-4. [Diff] /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
-5. [Diff] /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
-6. [Diff] /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
+8. [Diff] /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
+9. [Diff] /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
+10. [Diff] /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
+11. [Diff] /usage-statistics.cfg (_configuration differences for "authorization.admin.usage", 5.x version is "true" while 4.x version is "false"_)
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 
