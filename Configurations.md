@@ -7,7 +7,9 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 ##### All files in /config/email/ -- configures texts of emails to users  
 
 ##### Files in /config/crosswalks/
-1. /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)  
+1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
+2. [Diff] /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
+3. [Del] /oai/metadataFormats/oai_lockss.xsl
 
 
 
