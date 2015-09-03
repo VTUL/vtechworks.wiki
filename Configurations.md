@@ -15,6 +15,7 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 6. [New] /DIM2EZID.xsl (_5.x version: new added, converts metadata from DSpace Intermediat Format (DIM) into
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
 7. [Diff] /google-metadata.properties (_5.x version: change "google.citation_authors" to "google.citation_author"_)
+8. [Diff] /xhtml-head-item.properties (_5.x version: schema declaration change, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
 
 
 
