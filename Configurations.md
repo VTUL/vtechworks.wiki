@@ -8,7 +8,6 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 1. [Diff] 1) /bte_batch_import_error; 2) /bte_batch_import_success; 3) /doi_maintenance_error; 4) /internal_error;
 (_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
 2. [Diff] 1) /change_password; 2) /export_error; 3) /export_success; 4) /register; 5) submit_archive; 6) \submit_reject; 7) /submit_task; 8) /subscription; 9) /suggest (_content differences between 5.x and 4.x_)
-3. 
 
 ##### Files in /config/crosswalks/
 1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
@@ -20,6 +19,9 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 6. [Diff] /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
 7. [Diff] /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
 8. [Del] /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
+
+##### Files in /config/modules/
+1. [New]
 
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
