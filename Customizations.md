@@ -1,10 +1,12 @@
-### This page lists theme customizations that are *not* configurations stored in /dspace/config
+### This page lists theme customizations that are *not* configurations
+Configurations = DSpace assumes the code will be changed and provides support for the change
+Customizations = DSpace does not assume the code will be changed
 
 Consult https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2 for the location of local theme customizations
 
 ## Customizations that were present May 20, 2015
 
-* Remove author from homepage, add content-type facet browser after search, etc.
+* Add content-type facet browser after search, etc.
 * Add link to off-campus sign-in on front page 
 * Allow all users to see statistics
 * Video playback within in item record
