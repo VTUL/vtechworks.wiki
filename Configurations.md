@@ -9,8 +9,8 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 ##### Files in /config/crosswalks/
 1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
 2. [Diff] /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
-3. [Del] /oai/metadataFormats/oai_lockss.xsl (_5.x version lacked: oai lockss_)
-4. [Diff] /oai/xoai.xml (_5.x version lacked: Driver filters, OpenAIRE filter, oai LOCKSS format. Added: junii2 format_)
+3. [Del] /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
+4. [Diff] /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
 5. 
 
 
