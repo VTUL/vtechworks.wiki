@@ -5,8 +5,8 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 #### Files in the /dspace/config folder that changed from 4.x to 5.x 
 
 ##### All files in /config/email/ -- configures texts of emails to users  
-1. [Diff] /bte_batch_import_error; /bte_batch_import_success (_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
-2. 
+1. [Diff] 1) /bte_batch_import_error; 2) /bte_batch_import_success (_test differences. 5.x version used "VTechWorks", while 4.x version used "DSpace"_)
+2. [Diff]
 
 ##### Files in /config/crosswalks/
 1. [New] /oai/metadataFormats/junii2.xsl (_New added file, specifies values for metadata field_)
