@@ -53,6 +53,12 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 ######[Diff]
 1. /agents/example (_5.x version: Example spider filter changed_)
 
+##### Files in /config/spring/
+######[New]
+1.
+######[Diff]
+1. /api/discovery.xml (_Significant differences between 5.x version and 4.x version, configurations for discovery, 5.x versions lacked lots of search filters_)
+
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 ######[New]
 1. Batch import  (/aspects/Administrative)
