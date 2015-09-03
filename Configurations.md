@@ -1,5 +1,6 @@
 ### This page lists all configuration settings 
 Configurations = DSpace assumes the code will be changed and provides support for the change
+
 Customizations = DSpace does not assume the code will be changed
 
 Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Redmine wiki, https://redmine.lib.vt.edu/projects/vtechworks-projects/wiki.
