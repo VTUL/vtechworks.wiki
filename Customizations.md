@@ -1,0 +1,26 @@
+### This page lists theme customizations that are *not* configurations stored in /dspace/config
+
+Consult https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2 for the location of local theme customizations
+
+## Customizations that were present May 20, 2015
+
+* Remove author from homepage, add content-type facet browser after search, etc.
+* Add link to off-campus sign-in on front page 
+* Allow all users to see statistics
+* Video playback within in item record
+* Subtitle/caption support (only in use by 1 video at present)
+* Theme - customization to force smaller thumbnail width in Mirage theme
+* Theme customization - header/footer/logo/links
+* Theme - force Advanced Search link to appear even when Discovery search is enabled
+* Theme - left justify text in full item 
+* Theme - customized favicon
+* Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
+
+ 
+## Implemented previously but not present May 20, 2015
+* Theme like old Virginia Tech website
+* Expandable communities/collections list
+* Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
+* Display HTML articles inline for VT news collection
+* Display images inline for 4/16 collection
+* Various customizations for computer science technical reports collection
