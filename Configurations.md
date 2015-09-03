@@ -8,7 +8,7 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 
 
 
-## Files in the dspace-xmlui/ folder that changed from 4.x to 5.x 
+## Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 
 1. Batch import  (/aspects/Administrative)
 2. Item request and response  (/aspects/ViewArtifacts/sitemap.xmap)
