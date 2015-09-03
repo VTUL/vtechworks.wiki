@@ -7,6 +7,8 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 1. /dspace.cfg (_configuration differences between 5.x and 4.x. differences: assetstore, media filter and format filter, XSLTDisseminationCrosswalk, DSpaceAIPDisseminator, DSpaceMETSDisseminator, DSpaceAIPIngester, DSpaceMETSIngester, "event.dispatcher.default.consumers", doi, rdf, authority consumer, ORCID authority control, Mirage2 theme, "xmlui.bundle.upload", "xmlui.google.analytics.key", "request.item.helpdesk.override"_)
 2. /input-forms.xml (_hints for metadata fields input slightly different. differences: "dc.contributor.author", "dc.title.alternative", "dc.date.issued", "dc.identifier", "dc.language.iso", "dc.subject", "dc.description.abstract", "dc.description.sponsorship"_)
 3. /launcher.xml (_5.x version add new commands: "database", "index-authority", "rdfizer", "solr-export-statistics", "solr-import-statistics", "solr-reindex-statistics", "validate-date"; 5.x version removed commands: "test-database", "setup-database", "clean-database"_)
+4. /news-xmlui.xml (_The content of DIV["file.news.div.news"] is different between 5.x and 4.x version_)
+5. /xmlui.xconf (_5.x version used "Atmire Mirage2 Theme" theme_)
 
 ##### Files in /config/email/ -- configures texts of emails to users  
 ######[Diff]
