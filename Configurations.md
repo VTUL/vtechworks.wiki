@@ -14,16 +14,23 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 2. [New] /oai/XOAIConfiguration.xsd (_5.x version: new added file_)
 3. [New] /DIM2EZID.xsl (_5.x version: new added file, converts metadata from DSpace Intermediat Format (DIM) into
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
+
 4. [Diff] /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
 5. [Diff] /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
 6. [Diff] /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
 7. [Diff] /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
+
 8. [Del] /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
 
 ##### Files in /config/modules/
 1. [New] /rdf (_5.x version: new added folder,metadata rdf mapping_)
-2. [New] /altmetrics.cfg (_5.x version: new added file, impact metrics display configurations_)
-3. [New] /authentication-cas.cfg (_5.x version: new added file, CAS anthentication configurations_)
+2. [New] /rdf.cfg (_5.x version: new added file, config SPARQL endpoint, RDF conversion, etc._)
+3. [New] /altmetrics.cfg (_5.x version: new added file, impact metrics display configurations_)
+4. [New] /authentication-cas.cfg (_5.x version: new added file, CAS anthentication configurations_)
+5. [New] /disseminate-citation.cfg (_5.x verion: new added file, citation relevant configuration, but this configuration is not enabled yet_)
+6. [New] /google-analytics.cfg (_5.x version: new added file, used to config google statistics_)
+
+
 4. [Diff] /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
 5. [Diff] /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
 6. [Diff] /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
