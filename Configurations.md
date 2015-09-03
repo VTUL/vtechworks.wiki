@@ -95,3 +95,18 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 * Configuration - allow more simultaneous database connections
 * Configuration - metadata registry changes (should stay in place with upgrade)
 * Configuration - filetype registry changes (should stay in place with upgrade)
+* Some customizations/configurations for LOCKSS/MetaArchive operation
+* OAI configuration
+* LOCKSS manifest file
+* PDF Thumbnail filter (a better filter is included with DSpace 5; may require ITS support to install)
+* theme/configuration - display collection counts in theme
+* configuration - enable item level versioning
+* Emails - customized email text
+* configuration - change most appearances of “DSpace” to “VTechWorks”
+* Configuration - creative commons licenses
+* IP Authentication configuration for campus users, including the VPN address range
+* Configuration - send locked item request to Gail McMillan
+* Configuration - customized discovery search
+* Edit email texts in /config/email 
+* Remove Authors and Subjects facets from front page
+* Add extra filters for Advanced Search 
