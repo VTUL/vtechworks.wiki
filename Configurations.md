@@ -31,13 +31,13 @@ Also see documentation of customizations in VTechWorks_DSpace 3 and 4 in the Red
 metadata following the DataCite Schema for the Publication and Citation of Research Data_)
 
 ######[Diff]
-4. /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
-5. /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
-6. /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
-7. /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
+1. /oai/metadataFormats/mets.xsl (_Slight changes in values of metadata fields "dc.contributor" and "dc.date.available"_)
+2. /oai/xoai.xml (_5.x version: lacked Driver filters, OpenAIRE filter, oai LOCKSS format. Added junii2 format_)
+3. /google-metadata.properties (_5.x version: modified "google.citation_authors" to "google.citation_author"_)
+4. /xhtml-head-item.properties (_5.x version: schema declaration modification, corrected the declaration of "dc.rights" to "DC.rights", while 4.x version is "DC.relation"_)
 
 ######[Del]
-8. /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
+1. /oai/metadataFormats/oai_lockss.xsl (_5.x version: lacked oai lockss_)
 
 ##### Files in /config/modules/
 ######[New]
@@ -50,17 +50,17 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 7. /solrauthority.cfg (_5.x version: new added file, solr authority configuration, but this configuration is not enabled yet_)
 
 ######[Diff]
-8. /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
-9. /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
-10. /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
-11. /usage-statistics.cfg (_configuration differences for "authorization.admin.usage", 5.x version is "true" while 4.x version is "false"_)
+1. /authentication-ip.cfg (_5.x version add a bunch of IPs compared to 4.x version_)
+2. /authentication-shibboleth.cfg (_5.x version corrected "sword.compatability" to "sword.compatibility"_)
+3. /bulkedit.cfg (_Bulk metadata editor settings differences. "gui-item-limit" - a hard limit of the number of items allowed to be edited in one go in the UI is different, 5.x version is "1000" while 4.x version is "200"_)
+4. /usage-statistics.cfg (_configuration differences for "authorization.admin.usage", 5.x version is "true" while 4.x version is "false"_)
 
 ##### Files in /config/registries/
 ######[New]
 1. /eperson-types.xml (_5.x version: new added file, add eperson metadata_)
 
 ######[Diff]
-2. /dublin-core-types.xml (_Initial contents for Dublin Core type registry configuration, 5.x version added "dc.provenance" and "dc.rights"_)
+1. /dublin-core-types.xml (_Initial contents for Dublin Core type registry configuration, 5.x version added "dc.provenance" and "dc.rights"_)
 
 ##### Files in /config/spiders/
 ######[Diff]
