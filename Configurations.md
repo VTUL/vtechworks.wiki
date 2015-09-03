@@ -51,7 +51,7 @@ metadata following the DataCite Schema for the Publication and Citation of Resea
 
 ##### Files in /config/spiders/
 ######[Diff]
-1. /agents/example (_Example spider filter changed_)
+1. /agents/example (_5.x version: Example spider filter changed_)
 
 #### Files in the /dspace/dspace-xmlui/ folder that changed from 4.x to 5.x 
 ######[New]
