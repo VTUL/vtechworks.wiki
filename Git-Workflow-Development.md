@@ -15,9 +15,9 @@
 
 ### Current configuration
 VTUL/vtechworks is a copy of the main DSpace repository.  
-Updates from main DSpace repository must be manually loaded from another fork of the main DSpace repository.  
-Pull requests much also be submitted via this separate fork of the main DSpace repository.
-Disadvantage: Only one person can fetch from main DSpace?
+Updates from main DSpace repository must be manually loaded from a private clone of the main DSpace repository.  
+Pull requests much also be submitted via this private clone of the main DSpace repository.
+Disadvantage: Only the owner of the private clone can fetch from main DSpace to update VTUL/vtechworks?
 
 ### Possible fork configuration
 VTUL/vtechworks is a fork of the main DSpace repository.  
