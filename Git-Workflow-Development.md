@@ -1,6 +1,5 @@
 ## Goals
 
-
 * Make it easy to get updates from the main DSpace repository
 * Limit pull requests to our own repository, by default
 * Have the option to issue a pull request to the main DSpace repository
@@ -18,11 +17,12 @@
 VTUL/vtechworks is a copy of the main DSpace repository.  
 Updates from main DSpace repository must be manually loaded from another fork of the main DSpace repository.  
 Pull requests much also be submitted via this separate fork of the main DSpace repository.
+Disadvantage: Only one person can fetch from main DSpace?
 
 ### Possible fork configuration
 VTUL/vtechworks is a fork of the main DSpace repository.  
-Updates from main DSpace repository will automatically be fed to VTUL/vtechworks.  
-Pull requests will, by default, be sent to the main DSpace repository. We will research if there is a way to change this default behavior.
+Each user can fetch updates from main DSpace repository to VTUL/vtechworks.  
+Disadvantage: Pull requests will, by default, be sent to the main DSpace repository. We will research if there is a way to change this default behavior.
 
 ### Possible multi-fork configuration
 We considered another possible configuration, the [Forking Workflow][Atlassian Git Workflow Explanations], but it is more complicated and would need testing:  
