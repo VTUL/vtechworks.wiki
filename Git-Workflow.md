@@ -1,8 +1,9 @@
 VTUL/vtechworks is a copy of the main DSpace repository.  
-We are using the gitflow model.  See [A successful Git Branching Model - Gitflow] and/or [Comparing Workflows - Gitflow Workflow]
-We will develop on branch vt_5_x_dev. This branch will be used for releases on the branch dspace_5_x.   
-Use branching for larger and/or riskier changes.  
-Use single commits for smaller changes, such as a simple change to a config file.  
+We are using the [gitflow model](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).    
+We will develop on branch vt_5_x_dev. 
+We will issue releases on branch dspace_5_x.   
+You may push a single commit for small changes, such as a simple change to a config file, to vt_5_x_dev. 
+Create a branch off vt_5_x_dev for a larger and/or riskier change. When you have tested the change and are ready to contribute it to VTUL/vtechworks, issue a pull request for the branch.   
 Updates from the main DSpace repository to this project must be manually loaded. See maintainer instructions in Wiki.    
 Pull requests to the main DSpace project must be manually submitted. See maintainer instructions in Wiki. 
 
@@ -10,7 +11,6 @@ Pull requests to the main DSpace project must be manually submitted. See maintai
 
 * send message about new branch
 * document maintainer instructions
-* Jing will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
 
 ## Goals
 
@@ -33,12 +33,12 @@ Each developer has a fork of VTUL/vtechworks and submits a pull request to it.
 
 ## Resources
 
-[A successful Git Branching Model - Gitflow](http://nvie.com/posts/a-successful-git-branching-model/)
+["A successful Git Branching Model - Gitflow"](http://nvie.com/posts/a-successful-git-branching-model/)
 
-[Comparing Workflows - Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+["Comparing Workflows - Gitflow Workflow"](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
-[DSpace Development with Git](https://wiki.duraspace.org/display/DSPACE/Development+with+Git)
+["DSpace Development with Git"](https://wiki.duraspace.org/display/DSPACE/Development+with+Git)
 
-[Syncing a forked repository with an upstream] (https://help.github.com/articles/syncing-a-fork/)
+["Syncing a forked repository with an upstream"] (https://help.github.com/articles/syncing-a-fork/)
 
-[5.2 Distributed Git - Contributing to a Project, Pro Git](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project)
+["5.2 Distributed Git - Contributing to a Project." _Pro Git_](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project)
