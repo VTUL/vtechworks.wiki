@@ -1,6 +1,5 @@
-### Current configuration  
 VTUL/vtechworks is a copy of the main DSpace repository.  
-We are using the gitflow model.  
+We are using the gitflow model.  See [A successful Git Branching Model - Gitflow] and/or [Comparing Workflows - Gitflow Workflow]
 We will develop on branch vt_5_x_dev. This branch will be used for releases on the branch dspace_5_x.   
 Use branching for larger and/or riskier changes.  
 Use single commits for smaller changes, such as a simple change to a config file.  
@@ -34,14 +33,12 @@ Each developer has a fork of VTUL/vtechworks and submits a pull request to it.
 
 ## Resources
 
+[A successful Git Branching Model - Gitflow](http://nvie.com/posts/a-successful-git-branching-model/)
+
+[Comparing Workflows - Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
 [DSpace Development with Git](https://wiki.duraspace.org/display/DSPACE/Development+with+Git)
-
-[Atlassian Git Workflow Explanations](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/)
-
-[A successful Git Branching Model, (Gitflow description)](http://nvie.com/posts/a-successful-git-branching-model/)
 
 [Syncing a forked repository with an upstream] (https://help.github.com/articles/syncing-a-fork/)
 
 [5.2 Distributed Git - Contributing to a Project, Pro Git](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project)
-
-[Atlassian Git Workflow Explanations]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/ "Atlassian Git Workflow Explanations"
