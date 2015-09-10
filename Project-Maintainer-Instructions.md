@@ -23,6 +23,12 @@ Separate this into two documents (move some into the Git Workflow document)
 ### How to run tests
 
 ### How to handle pull requests
+When someone has submitted a pull request, it will appear in GitHub in the Pull Requests list.  
+Click on its title to review the changes as a diff.  
+Pull the branch to your local machine to test it.  
+There is a form to correspond with the requester.  
+If the branch is ready to merge, click the "Merge pull request" button. 
+After the merge, if it is a merge that we may want to submit to the official DSpace project, don't delete the branch. If we won't want to contribute the branch, then delete it.
 
 ### How to revert unfinished or broken changes before a release
 
