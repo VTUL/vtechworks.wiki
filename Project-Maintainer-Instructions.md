@@ -1,4 +1,6 @@
-TODO: Separate this into two documents (move some into the Git Workflow document)
+## TO DO: 
+Separate this into two documents (move some into the Git Workflow document)  
+Anne will test maintenance instructions.  
 
 ## Keeping the project up to date with changes from DSpace
 
@@ -22,14 +24,9 @@ TODO: Separate this into two documents (move some into the Git Workflow document
 
 ## How to handle pull requests
 
-## When to use branching; when to use single, direct commit
-
-## How to create and use branches
-
 ## How to revert unfinished or broken changes before a release
 
 
-Anne will test maintenance instructions.
 
 
 
