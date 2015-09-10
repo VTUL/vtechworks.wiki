@@ -9,7 +9,6 @@
 
 ## To Do
 
-* Research and test options, such as copy vs fork in GitHub
 * Provide guidelines and documentation for branching vs simple commit
 * Jing will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
 
