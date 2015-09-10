@@ -11,14 +11,16 @@
 
 * Research and test options, such as copy vs fork in GitHub
 * Provide guidelines and documentation for branching vs simple commit
-* Jing Pu will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
+* Jing will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
 
 ### Current configuration
 VTUL/vtechworks is a copy of the main DSpace repository.  
-Updates from main DSpace repository must be manually loaded from a private clone of the main DSpace repository.  
-Pull requests much also be submitted via this private clone of the main DSpace repository.
-Disadvantage: Only the owner of the private clone can fetch from main DSpace to update VTUL/vtechworks?
+Updates from main DSpace repository must be manually loaded. See maintainer instructions in Wiki.  
+Pull requests to main DSpace project must be manually submitted. See maintainer instructions in Wiki. 
 
+We are using the gitflow model
+
+## Options not taken
 ### Possible fork configuration
 VTUL/vtechworks is a fork of the main DSpace repository.  
 Each user can fetch updates from main DSpace repository to VTUL/vtechworks.  
