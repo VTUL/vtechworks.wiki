@@ -10,7 +10,6 @@ Pull requests to the main DSpace project must be manually submitted. See [Projec
 
 ## To Do
 
-* send message about new branch
 * document maintainer instructions
 
 ## Resources
