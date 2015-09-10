@@ -9,15 +9,16 @@
 
 ## To Do
 
-* Provide guidelines and documentation for branching vs simple commit
+* send message about new branch
+* document maintainer instructions
 * Jing will evaluate the [GitHub Desktop](https://desktop.github.com) tool 
 
 ### Current configuration
-VTUL/vtechworks is a copy of the main DSpace repository.  
-Updates from main DSpace repository must be manually loaded. See maintainer instructions in Wiki.  
-Pull requests to main DSpace project must be manually submitted. See maintainer instructions in Wiki. 
-
-We are using the gitflow model
+VTUL/vtechworks is a copy of the main DSpace repository. 
+We are using the gitflow model.
+We will develop on branch vt_5_x_dev. This branch will be used for releases on the branch dspace_5_x. 
+Updates from the main DSpace repository to this project must be manually loaded. See maintainer instructions in Wiki.  
+Pull requests to the main DSpace project must be manually submitted. See maintainer instructions in Wiki. 
 
 ## Options not taken
 ### Possible fork configuration
