@@ -8,10 +8,6 @@ Create a branch off vt_5_x_dev for a larger or riskier change. When you have tes
 Updates from the main DSpace repository to this project must be manually loaded. See [Project Maintainer Instructions](https://github.com/VTUL/vtechworks/wiki/Project-Maintainer-Instructions) in Wiki.    
 Pull requests to the main DSpace project must be manually submitted. See [Project Maintainer Instructions](https://github.com/VTUL/vtechworks/wiki/Project-Maintainer-Instructions) in Wiki. 
 
-## To Do
-
-* document maintainer instructions
-
 ## Resources
 
 ["A successful Git Branching Model - Gitflow"](http://nvie.com/posts/a-successful-git-branching-model/)
