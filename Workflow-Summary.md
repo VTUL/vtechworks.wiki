@@ -7,7 +7,7 @@ New VTechWorks changes will be decided at sprint planning meetings. These change
 The main branch for development will be vt_5_x_dev. Use
 
 - feature branches based on vt_5_x_dev to implement new features and changes that require feedback.
-- commits directly to vt_5_x_dev for simple configuration changes
+- [commits directly to vt_5_x_dev](3a.-Pushing-local-changes-to-GitHub) for simple configuration changes
 
 Daily standup meetings will be held to discuss progress and issues. Every other week, changes to the vt_5_x_dev branch will be deployed to development systems (Monday), tested by the team (Tuesday), and then demonstrated at the sprint showcase (Thursday).
 
@@ -20,7 +20,6 @@ Occasionally, there may be a need to deploy hot fixes to production in between r
 ### Advantages
 
 ### Disadvantages
-
 
 
 
