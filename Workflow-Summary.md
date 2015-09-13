@@ -9,7 +9,7 @@ The main branch for development will be vt_5_x_dev. Use
 - feature branches based on vt_5_x_dev to implement new features and changes that require feedback.
 - commits directly to vt_5_x_dev for simple configuration changes
 
-Daily standup meetings will be held to discuss progress and issues. Every other week, changes to the vt_5_x_dev branch will be deployed to development systems (Monday), tested by the team (Tuesday), and then demoed at the sprint showcase (Thursday).
+Daily standup meetings will be held to discuss progress and issues. Every other week, changes to the vt_5_x_dev branch will be deployed to development systems (Monday), tested by the team (Tuesday), and then demonstrated at the sprint showcase (Thursday).
 
 When it is nearly time for a release based on feature completeness and quality, a new release branch will be created based on the vt_5_x_dev, and the branch can be deployed to pre-production. Development for major features that are not part of the release can continue on feature branches, but the new release branch is only for fixing bugs related to the imminent release.
 
