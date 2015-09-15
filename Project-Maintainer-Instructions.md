@@ -19,9 +19,11 @@
 ### Test
 
 ### Manage pull requests
-* When someone has submitted a pull request, it will appear in GitHub in the Pull Requests list.  
-* Click on its title to review the changes as a diff.  
-* Pull the branch to your local machine to test it. There is a form to correspond with the requester if need be.
+* When someone has submitted a pull request, it will appear in GitHub in the Pull Requests list, ["Managing pull requests"](https://help.github.com/articles/using-pull-requests/#managing-pull-requests).  
+* Click on its title to review the changes as a diff, ["Review proposed changes"](https://help.github.com/articles/using-pull-requests/#review-proposed-changes).  
+* Create a branch on your local machine to test the pull request. 
+* Pull the branch to your local machine to test it. 
+* There is a form to correspond with the requester if need be, ["Pull request discussion"](https://help.github.com/articles/using-pull-requests/#pull-request-discussion).
 * If the branch is ready to merge, click the "Merge pull request" button. 
 * After the merge, if it is a merge that we may want to submit to the official DSpace project, don't delete the branch. If we won't want to contribute the branch, then delete it.
 
