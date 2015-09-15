@@ -30,14 +30,3 @@ Pull requests to the main DSpace project must be manually submitted. See [Projec
 * Branch off when it’s time for a release… but release tagging in GitHub might work just as well
 * Any new repository should be current with all Virginia Tech updates/configuration changes
 * Allow multiple people to act as maintainer of the project 
-
-## Other Options Considered
-### Possible fork configuration
-VTUL/vtechworks is a fork of the main DSpace repository.  
-Each user can fetch updates from main DSpace repository to VTUL/vtechworks.  
-Disadvantage: Pull requests will, by default, be sent to the main DSpace repository. We will research if there is a way to change this default behavior.
-
-### Possible multi-fork configuration
-We considered another possible configuration, the [Forking Workflow][Atlassian Git Workflow Explanations], but it is more complicated and would need testing:  
-VTUL/vtechworks is a fork of the main DSpace repository.   
-Each developer has a fork of VTUL/vtechworks and submits a pull request to it. 
