@@ -3,7 +3,11 @@ Configurations = DSpace assumes the code will be changed and provides support fo
 
 Customizations = DSpace does not assume the code will be changed
 
-Consult https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2 for the location of local theme customizations
+###Mirage2
+[DSpace wiki](https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2) for the location of local theme customizations
+
+[Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
+[SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
 ## Customizations that were present May 20, 2015
 
