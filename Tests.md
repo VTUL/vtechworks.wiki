@@ -1,7 +1,7 @@
 ### This page lists tests to run on new release candidates of VTechWorks
 See also the DSpace "Testathon" pages for tests to run on particular versions of DSpace: https://wiki.duraspace.org/display/DSPACE/Testathon 
 
-# Definitions 
+### Definitions 
 See also DSpace Item State Definitions at https://wiki.duraspace.org/display/DSDOC5x/DSpace+Item+State+Definitions 
 
 * Embargoed item - an item whose metadata is public, but which has one or more files that will not be released for public view until a particular time. Note that this differs from the definition of embargoed ETDs used by the Graduate School and ETD-db. Neither the metadata or files of embargoed ETDs are viewable. Most embargoed ETDs have not been loaded to VTechWorks. The few embargoed ETDs in VTechWorks are in withdrawn status. (see below).
@@ -12,7 +12,12 @@ See also DSpace Item State Definitions at https://wiki.duraspace.org/display/DSD
 
 * Private item - an item that is not discoverable by users but is available through backend services such as OAI-PMH and the REST API. 
 
-### TESTS
+## Tests
+
+### Automated testing with Selenium
+
+Selenium IDE is a Firefox plugin that lets you record interactions with a website and play the interactions back later. It's intended to facilitate repeated testing, and you can add checks for content on the page to make sure the site is behaving as expected.
+[vtechworks_selenium_tests](https://git.it.vt.edu/vtkeithg/vtechworks_selenium_tests)
 
 #### BASIC VIEWING
 * Check that items are findable by handle server URL
