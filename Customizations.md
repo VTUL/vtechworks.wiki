@@ -3,9 +3,20 @@ Configurations = DSpace assumes the code will be changed and provides support fo
 
 Customizations = DSpace does not assume the code will be changed
 
-###Mirage2
-[DSpace wiki](https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2) for the location of local theme customizations
+### Overlays
 
+Maven provides for overlays. This is a method of overriding Java classes. The advantages include
+* overwritten classes can be written once and used in multiple locations
+* the common location for overlays makes it easier to maintain customizations as the DSpace software evolves
+
+Basically, you will need to find the file that you wish to change; copy the file to the correct overlay location in [dspace-source]/dspace/modules/*; then make the changes to that copy. You can also create new overlay files in this location.
+
+[DSpace 5 User Manual - Maven WAR Overlays](https://wiki.duraspace.org/display/DSDOC5x/Advanced+Customisation#AdvancedCustomisation-MavenWAROverlays)  
+[Maven Overlays](http://maven.apache.org/plugins/maven-war-plugin/overlays.html)  
+[Making DSpace 1.5 Your Own: Customizations via Overlays](http://www.slideshare.net/tdonohue/making-dspace-15-your-own-customizations-via-overlays) is old but explains how overlays work in DSpace.
+
+###Mirage2
+[DSpace wiki](https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2) for the location of local theme customizations  
 [Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
