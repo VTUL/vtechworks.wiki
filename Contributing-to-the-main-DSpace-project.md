@@ -1,4 +1,4 @@
-### Submit an Issue
+### Submit an issue
 Create a ticket in the [DSpace Issue Tracker](https://jira.duraspace.org/browse/DS).
 ### Contribute to the [DSpace Wiki](https://wiki.duraspace.org/display/DSDOC5x/DSpace+5.x+Documentation)
 #### Simple contribution   
