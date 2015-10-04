@@ -11,7 +11,7 @@ You can add a comment on the relevant page of the wiki.
 ### Contribute code changes  
 If you make a code change that you would like to contribute back to the main project, follow the [Code Contribution Guidelines](https://wiki.duraspace.org/display/DSPACE/Code+Contribution+Guidelines). The DSpace project prefers that you submit the code change as a pull request in the GitHub [DSpace project](https://github.com/DSpace/DSpace). This means that you will need to fork the GitHub DSpace project. You can add your Github fork of the DSpace project as another remote named "upstream" of your local clone of VTUL/vtechworks. See the DSpace [Development with Git](https://wiki.duraspace.org/display/DSPACE/Development+with+Git).
 
-A consideration is that we have been making our changes to the 5_x branch. They would probably prefer to have the pull request made to the master branch, if that is applicable. We might want to check with them about that.
+We have been making our changes to the 5_x branch. The main DSpace project would probably prefer to have the pull request made to the master branch, if applicable.
 
 #### A possible workflow
 1. Create a feature branch locally off the 5_x branch, develop and commit changes. Don't merge the branch.  
