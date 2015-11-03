@@ -12,11 +12,13 @@ Note that you will probably need at least 8Gb of memory on your computer to inst
 a [client](https://en.wikipedia.org/wiki/Client_%28computing%29). 
 
 ```
-sudo apt-get install virtualbox virtualox-ext-pack
+sudo apt-get install virtualbox virtualbox-ext-pack
 ``` 
 
 *  Download and install [Vagrant](http://vagrantup.com) for your operating system. Vagrant is a tool for managing virtual servers such as the one you will create with VirtualBox.
-
+```
+sudo apt-get install vagrant
+``` 
 *  Check permissions on the .vagrant.d directory in your home directory:
 ```
 ls -al
@@ -34,17 +36,20 @@ ruby -e "(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/i
 
 * Install [Ansible](http://ansible.com). Ansible is a tool that allows automatic configuration and deployment of complex systems like DSpace. If you are using OS X, paste the following at the command line:
 ```
-brew install ansible
+sudo apt-get install ansible
 ```
 
 * Install [Java](https://java.com/en/download/) and the [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (and make sure you do so before you install Maven). Java is the language DSpace is written in, as well as a runtime environment, virtual machine, and development kit for your computer. The following command will also install the Java Development Kit (Oracle JDK). If you are using OS X, paste the following at the command line:
 ```
-brew install Caskroom/cask/java
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java7-installer
+sudo apt-get install oracle-java7-set-default
 ```
 
 * Install [Maven](https://maven.apache.org/). Maven is a software management tool that "can manage a project's build, reporting and documentation from a central piece of information." The following command will install version 3.2 of Maven. If you are using OS X, paste the following at the command line:
 ```
-brew install homebrew/versions/maven32
+sudo apt-get install maven
 ```
 If you find you need another version of Maven, you can use the following commands to install the correct version:
 ```
