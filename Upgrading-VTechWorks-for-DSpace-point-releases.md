@@ -52,7 +52,11 @@ git commit
 
 ## Package and test
 
-Follow the instructions 
+Follow the instructions in the [Making Changes on the Local Development Environment](https://github.com/VTUL/vtechworks/wiki/3.-Making-changes-on-the-local-development-environment) document for building DSpace and deploying it to your Local Development Environment.
+
+For ideas about what to test, you can look on [this page](https://github.com/VTUL/vtechworks/wiki/9.-Testing). Also pay attention to new features.
+
+
 ## Push the branch to GitHub
 Now that the changes have been merged into your new branch and you have started testing on your local system, you can also push the new branch up to GitHub to make it easier for others to test.
 
@@ -62,3 +66,5 @@ git push --set-upstream origin add_5_4_changes
 
 ## Create a WIP pull request for the branch on GitHub
 When testing is successful and the updates can be merged back into VTechWorks , create a pull request into the development branch per the standard procedure on GitHub.
+
+The pull request can be marked with WIP in the title to indicate that it is a work in progress, and to request that it not be merged just yet.
