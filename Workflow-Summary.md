@@ -17,10 +17,6 @@ When the release is ready, it will be merged into the dspace-5_x branch, tagged 
 
 Occasionally, there may be a need to deploy hot fixes to production in between releases. A branch will be created based on the dspace-5_x branch (because the last commit holds the latest production version) and then merged into the dspace-5_x branch for deployment, and then merged into the pending release branch, or the vt_5_x_dev branch if there is no current release branch.
 
-### Advantages
-
-### Disadvantages
-
 
 
 
