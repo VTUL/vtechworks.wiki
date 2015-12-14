@@ -26,7 +26,7 @@ Basically, you will need to find the file that you wish to change; copy the file
 * Discovery facets for ETDs
 
 
-## Customizations that were present May 20, 2015
+## Customizations to DSpace 3.X (present May 20, 2015)
 
 * Add content-type facet browser after search, etc.
 * Add link to off-campus sign-in on front page 
@@ -41,7 +41,7 @@ Basically, you will need to find the file that you wish to change; copy the file
 * Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
 
  
-## Implemented previously but not present May 20, 2015
+## Customizations to DSpace 2.x (implemented previously but not present May 20, 2015)
 * Theme like old Virginia Tech website
 * Expandable communities/collections list
 * Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
