@@ -9,7 +9,7 @@ Maven provides for overlays. This is a method of overriding Java classes. The ad
 * overwritten classes can be written once and used in multiple locations
 * the common location for overlays makes it easier to maintain customizations as the DSpace software evolves
 
-Basically, you will need to find the file that you wish to change; copy the file to the correct overlay location in [dspace-source]/dspace/modules/*; then make the changes to that copy. You can also create new overlay files in this location.
+Basically, you will need to find the file that you wish to change; copy the file to the correct overlay location in [dspace-source]/dspace/modules/*; then make the changes to that copy. You can also create new overlay files in this location. If a change is in the [dspace-source]dspace/modules directory, it is considered an overlay. For instance, if you want to change a system messages displayed on a page, you can make a change in [dspace-source]dspace/modules/xmlui/src/main/webapp/i18n/messages.xml. Major updates to DSpace will overwrite this file. 
 
 [DSpace 5 User Manual - Maven WAR Overlays](https://wiki.duraspace.org/display/DSDOC5x/Advanced+Customisation#AdvancedCustomisation-MavenWAROverlays)  
 [Maven Overlays](http://maven.apache.org/plugins/maven-war-plugin/overlays.html)  
@@ -19,6 +19,12 @@ Basically, you will need to find the file that you wish to change; copy the file
 [DSpace wiki](https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2) for the location of local theme customizations  
 [Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
+
+## Customizations to DSpace 4.X
+
+* Changes to messages.xml
+* Discovery facets for ETDs
+
 
 ## Customizations that were present May 20, 2015
 
