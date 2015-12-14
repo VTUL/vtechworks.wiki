@@ -20,13 +20,13 @@ Basically, you will need to find the file that you wish to change; copy the file
 [Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
-## Customizations to DSpace 4.X
+## Customizations to DSpace 4.x
 
 * Changes to messages.xml
 * Discovery facets for ETDs
 
 
-## Customizations to DSpace 3.X (present May 20, 2015)
+## Customizations to DSpace 3.x (present May 20, 2015)
 
 * Add content-type facet browser after search, etc.
 * Add link to off-campus sign-in on front page 
