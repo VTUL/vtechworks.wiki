@@ -21,7 +21,7 @@ Basically, you will need to find the file that you wish to change; copy the file
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
 ## Current Customizations 
-### Give a short description of the change, a link to the commit(s), and/or the path of the file name customized
+**Give a short description of the change, a link to the commit(s), and/or the path of the file name customized**
 
 * Language - Changes to messages.xml
 * Search - Add content-type facet browser after search, etc.
@@ -41,7 +41,7 @@ Basically, you will need to find the file that you wish to change; copy the file
 * Functions - Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
 
  
-## Customizations to DSpace 2.x (implemented previously but not present May 20, 2015)
+### Customizations to DSpace 2.x (implemented previously but not present May 20, 2015)
 * Theme like old Virginia Tech website
 * Expandable communities/collections list
 * Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
