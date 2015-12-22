@@ -20,25 +20,25 @@ Basically, you will need to find the file that you wish to change; copy the file
 [Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
-## Customizations to DSpace 4.x
+## Current Customizations 
+### Give a short description of the change, a link to the commit(s), and/or the path of the file name customized
 
-* Changes to messages.xml
-* Discovery facets for ETDs
-
-
-## Customizations to DSpace 3.x (present May 20, 2015)
-
-* Add content-type facet browser after search, etc.
-* Add link to off-campus sign-in on front page 
-* Allow all users to see statistics
-* Video playback within in item record
-* Subtitle/caption support (only in use by 1 video at present)
+* Language - Changes to messages.xml
+* Search - Add content-type facet browser after search, etc.
+* Home - Add link to off-campus sign-in on front page 
+* Home - Allow all users to see statistics & put stats on front page
+* Item - Video playback within in item record
+* Item - Subtitle/caption support (only in use by 1 video at present)
+* Collection - Custom submission form for NDTLD
+* Collection - Custom submission form for OMALS
+* Collection - Customizations for computer science technical reports collection
+* Collection - Add Discovery browse facets for ETD collection
 * Theme - customization to force smaller thumbnail width in Mirage theme
-* Theme customization - header/footer/logo/links
+* Theme - header/footer/logo/links
 * Theme - force Advanced Search link to appear even when Discovery search is enabled
 * Theme - left justify text in full item 
 * Theme - customized favicon
-* Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
+* Functions - Customized item importer to allow embargo date to be set on etds upon import (not sure if this feature is in use)
 
  
 ## Customizations to DSpace 2.x (implemented previously but not present May 20, 2015)
@@ -47,4 +47,4 @@ Basically, you will need to find the file that you wish to change; copy the file
 * Video from Rebecca embedded in theme: https://www.youtube.com/watch?v=0I3bklg8wz4
 * Display HTML articles inline for VT news collection
 * Display images inline for 4/16 collection
-* Various customizations for computer science technical reports collection
+
