@@ -21,9 +21,9 @@ Basically, you will need to find the file that you wish to change; copy the file
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
 ## Current Customizations 
-**Give a short description of the change, a link to the commit(s), and/or the path of the file name customized**
+**Give the path of the file name(s) customized and a short description of the change 
 
-* Language - Changes to messages.xml
+* Language - Changes to language of system messages dspace/
 * Search - Add content-type facet browser after search, etc.
 * Home - Add link to off-campus sign-in on front page 
 * Home - Allow all users to see statistics & put stats on front page
