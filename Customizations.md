@@ -1,11 +1,11 @@
 ### This page lists theme customizations that are *not* configurations
 Configurations = DSpace assumes the code will be changed and provides support for the change 
 
-Customizations = DSpace does not assume the code will be changed
+Customizations = DSpace does not assume the code will be changed, and therefore system upgrades will overwrite the change
 
 ### Overlays
 
-Maven provides for overlays. This is a method of overriding Java classes. The advantages include
+Maven provides for overlays, which we consider to be customizations, not configurations. This is a method of overriding Java classes. The advantages include
 * overwritten classes can be written once and used in multiple locations
 * the common location for overlays makes it easier to maintain customizations as the DSpace software evolves
 
@@ -16,18 +16,20 @@ Basically, you will need to find the file that you wish to change; copy the file
 [Making DSpace 1.5 Your Own: Customizations via Overlays](http://www.slideshare.net/tdonohue/making-dspace-15-your-own-customizations-via-overlays) is old but explains how overlays work in DSpace.
 
 ###Mirage2
+The Mirage2 theme does allow for certain configurations, but other changes to the theme will be overwritten by theme / system upgrades.
+
 [DSpace wiki](https://wiki.duraspace.org/display/DSDOC5x/Mirage+2+Configuration+and+Customization#Mirage2ConfigurationandCustomization-CustomizingMirage2) for the location of local theme customizations  
 [Mirage2 readme](https://github.com/DSpace/DSpace/tree/master/dspace-xmlui-mirage2)  
 [SUNScholar Mirage2 Guide](http://wiki.lib.sun.ac.za/index.php/SUNScholar/XMLUI_Theme/M2)  
 
 ## Current Customizations 
-**Give the path of the file name(s) customized and a short description of the change 
+**Give the path of the file name(s) customized and a short description of the change. If we have a list paths to system files changed, we can take the most recent copies of those files and simply put them in the correct place in new versions of DSpace.** 
 
-* Language - Changes to language of system messages dspace/
-* Search - Add content-type facet browser after search, etc.
-* Home - Add link to off-campus sign-in on front page 
-* Home - Allow all users to see statistics & put stats on front page
-* Item - Video playback within in item record
+* Changes to various system messages: /dspace/modules/xmlui/src/main/webapp/i18n
+* Add content-type facet browser after search, etc.
+* Add link to off-campus sign-in on front page 
+* Allow all users to see statistics & put stats on front page
+* Video playback within in item record
 * Item - Subtitle/caption support (only in use by 1 video at present)
 * Collection - Custom submission form for NDTLD
 * Collection - Custom submission form for OMALS
