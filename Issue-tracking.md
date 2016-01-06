@@ -11,13 +11,14 @@ Report issues related to how VTechWorks functions or looks using the [GitHub iss
 
 #### Opening issues
 * Be as specific as possible about the problem or feature: it's helpful to include links to examples and/or screenshots. 
-* Always assign a *label* to an issue when you create it. Only the "product owner," i.e., the VTechWorks manager, should use the "current sprint" label, however. See the section on Labels below for more info. 
+* Always assign a *label* to an issue when you create it. Only the "product owner," i.e., the VTechWorks manager, should use the green current sprint label, however. See the section on Labels below for more info. 
 * In general, it is best not to assign the issue to anyone when you create it, but if there is only one person who can logically address the issue, feel free to assign it to them. See the section on Assigning Issues below.
 
 #### Labels
 * bug - Use the "bug" label when a key functionality of VTechWorks is not working as it is supposed to. Bugs should be prioritized by developers, but even bugs can often wait until the next sprint to be fixed. If a bug is critical, meaning that it interferes with users' or administrators' ability to use the site in production, mention the VTechWorks manager in the issue and ask that the bug be assigned to the current sprint. This will only happen if the bug truly blocks crucial functions of the system. 
-* current sprint - Do not use the "current sprint" label unless you are the product owner (VTechWorks manager). The "current sprint" label identifies what we should be working on now. Current sprint tasks are determined and labeled in the sprint planning meeting, where the product owner prioritizes issues and developers decide which of the top priority issues they might reasonably be able to complete in the coming sprint.  
+* [current sprint] (green label) - Do not use the current sprint label unless you are the product owner (VTechWorks manager). The current sprint label identifies what we should be working on now. Current sprint tasks are determined and labeled in the sprint planning meeting, where the product owner prioritizes issues and developers decide which of the top priority issues they might reasonably be able to complete in the coming sprint.  
 * documentation - Use the "documentation" label when there are help pages for developers or system administrators that need to be written. 
+* dspacecore - Use the "dspacecore" label to identify fixed issues whose code should be contributed back to the core DSpace project. 
 * enhancement - Use the "enhancement" label to feature requests, interface requests, and requests for new modules or functions. 
 * question - Use the "question" label if you have a question. This can also be applied to issues that have generated long comment threads which need to be resolved. 
 * revisit later - Use the "revisit later" label for all issues that are not in the current sprint. Issues with this label will be evaluated at the next sprint planning meeting. Issues with this label are part of the product backlog.
