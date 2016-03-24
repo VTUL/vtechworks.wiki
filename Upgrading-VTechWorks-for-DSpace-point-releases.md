@@ -61,6 +61,35 @@ Does this mean that one needs to do a comparison of all the new files to see whi
 
 For example, in the DSpace 5.5 update, a file was changed in https://jira.duraspace.org/browse/DS-2893. That files, `dspace-xmlui-mirage2/src/main/webapp/styles/classic_mirage_color_scheme/_general.scss` is overlayed in our repository at `dspace/modules/xmlui-mirage2/src/main/webapp/themes/vtmirage2/styles/classic_mirage_color_scheme`. Do I need to copy that change to the file there?
 
+### Check for files that have changed in latest point release
+Get old_commit #
+```
+git checkout vt_5_x_dev
+git log
+```
+Get new_commit #
+
+```
+git checkout add_5_5
+git log
+```
+Get list of files that have changed
+```
+git diff --name-only old_commit new_commit
+```
+In BBEdit, copy and past the list of files to remove pom.xml files from the list
+```  
+find: ^.*/pom\.xml\r  
+replace:   
+settings: selection only, grep
+```  
+Get list of files in modules/
+```
+cd dspace/modules
+find ./*/src -type f ! -name ".gitignore"
+```
+Compare this list of files in modules/ to the first list of changes. Copy changes from the changed point release files into the respective files in modules/.
+
 ## Package and test
 
 Follow the instructions in the [Making Changes on the Local Development Environment](https://github.com/VTUL/vtechworks/wiki/3.-Making-changes-on-the-local-development-environment) document for building DSpace and deploying it to your Local Development Environment.
