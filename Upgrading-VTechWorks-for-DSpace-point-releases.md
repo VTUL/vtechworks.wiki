@@ -49,6 +49,17 @@ After the conflicts have been resolved, perform:
 ```
 git commit
 ```
+## Questions about Maven WAR Overlays
+
+According to https://wiki.duraspace.org/display/DSDOC5x/Advanced+Customisation,
+ 
+"Maven WAR Overlays
+
+Much of the customisation described in the JSPUI and XMLUI customisation sections is based on Maven WAR Overlays. In short, any classes or files placed in [dspace-source]/dspace/modules/* will be overlayed onto the selected WAR. This includes both new and amended files."
+
+Does this mean that one needs to do a comparison of all the new files to see which ones are overlayed in our modules folder? Then it would seem, we would need to copy those changes to our version of the file in modules and change it from there.
+
+For example, in the DSpace 5.5 update, a file was changed in https://jira.duraspace.org/browse/DS-2893. That files, `dspace-xmlui-mirage2/src/main/webapp/styles/classic_mirage_color_scheme/_general.scss` is overlayed in our repository at `dspace/modules/xmlui-mirage2/src/main/webapp/themes/vtmirage2/styles/classic_mirage_color_scheme`. Do I need to copy that change to the file there?
 
 ## Package and test
 
