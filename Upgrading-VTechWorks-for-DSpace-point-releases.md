@@ -59,11 +59,9 @@ Much of the customisation described in the JSPUI and XMLUI customisation section
 
 This mean that one needs to do a comparison of all the new files to see which ones are overlayed in our modules folder. Then one needs to copy those changes to our version of the file in modules.
 
+The DSpace project doesn't have a theme called vtmirage2, which we created. We added it as an overlay, but the overlay adds to the project rather than replaces files. However, there may be files in our theme that will need to be merged with the files from the point release. And they may be in a slightly different directory.
+
 For example, in the DSpace 5.5 update, a file was changed in https://jira.duraspace.org/browse/DS-2893. That files, `dspace-xmlui-mirage2/src/main/webapp/styles/classic_mirage_color_scheme/_general.scss` is overlayed in our repository at `dspace/modules/xmlui-mirage2/src/main/webapp/themes/vtmirage2/styles/classic_mirage_color_scheme`. 
-
-"The DSpace project doesn't have a theme called vtmirage2 - that's our own making. So we're using an overlay, but the overlay actually adds to the project instead of replacing. Though, the files in vtmirage2 may, through another mechanism, replace and override the files in the mirage2 directory that you've identified.
-
-The mirage2 based themes are structured a bit differently than other xmlui themes used to be, so I can't speak definitively without trying it or examining it. If you test after merging and our vtmirage2 theme doesn't have the behavior or style from the DSpace mirage2 change, and you want it to be there, then the file you've identified seems like the correct place to make the change. It might be worth testing, first, though, before you do that."
 
 ### Check for files that have changed in latest point release
 Get old_commit #
