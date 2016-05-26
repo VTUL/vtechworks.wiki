@@ -4,8 +4,6 @@ Welcome to the VTechWorks Wiki! Use these pages to document anything about the V
 * Pre-production (test site) version of VTechWorks: https://vtechworks.pprd.lib.vt.edu 
 * Development version of VTechWorks: http://vtechworks.dev.lib.vt.edu 
 
-Redmine Wiki for VTechWorks versions 3 and 4: https://redmine.lib.vt.edu/projects/vtechworks-projects/wiki
-
 VTechWorks versions 4 code: Google Drive Digital Research Services/VTechWorks Team/Technology/vtechworks_dspace4.tar.gz
 
 Selenium Tests, https://git.it.vt.edu/vtkeithg/vtechworks_selenium_tests.
