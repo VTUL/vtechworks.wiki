@@ -34,4 +34,4 @@ you may actually need to free some space as in the next steps.
 `sudo /usr/sbin/service tomcat7 start`
 
 
-If the above steps don't work, you can provision a new LDE with vagrant.
+If the above steps don't work, you can [provision a new LDE](https://github.com/VTUL/vtechworks/wiki/1.-Setting-up-a-local-development-environment-on-Mac) with vagrant.
