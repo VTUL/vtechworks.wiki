@@ -4,6 +4,8 @@
 
 Report issues related to how VTechWorks functions or looks using the [GitHub issue tracker for the VTechWorks project](https://github.com/VTUL/vtechworks/issues). You must have a GitHub account to open an issue, but anyone with a GitHub account may open one. Only members of the [VTechWorks Team](https://github.com/orgs/VTUL/teams/vtechworks) may assign or close issues. 
 
+Report security or sensitive issues in the [GitLab issue tracker for the VTechWorks documentation project](https://git.it.vt.edu/digital-research-services/VTechWorks_Documentation/issues).
+
 #### General guide to issues
 * See https://guides.github.com/features/issues/ for how to use GitHub's issue tracker, including how to use useful features like *mentions* (using the @ symbol plus a GitHub username to get someone's attention) and *references* (using the # symbol plus an issue number to refer to another issue). 
 * Everyone on the team has the ability and the responsibility to open issues, to close issues, and to assign issues to another team member. Any resulting conflicts (as if!) will be resolved by the VTechWorks "product owner," i.e., the VTechWorks manager. 
