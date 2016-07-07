@@ -17,6 +17,8 @@ you may actually need to free some space as in the next steps.
 
 `sudo -u tomcat7 rm -rf /dspace/*bak*`
 
+(My backup files are owned by root:root - @alaw)
+
 ### Remove old log files
 
 `sudo -u tomcat7 rm /dspace/log/*log*`
