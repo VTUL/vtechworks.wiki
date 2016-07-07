@@ -17,11 +17,13 @@ you may actually need to free some space as in the next steps.
 
 `sudo -u tomcat7 rm -rf /dspace/*bak*`
 
-(My backup files are owned by root:root - @alaw)
+(My backup files are owned by root:root - @alaw, so `sudo rm -rf /dspace/*bak*`)
 
 ### Remove old log files
 
 `sudo -u tomcat7 rm /dspace/log/*log*`
+
+(My many backup files are owned by root:root - @alaw, so `sudo -u vtechworks rm -rf /dspace/log/*log*`)
 
 ### Stop tomcat and postgres again (in case it didn't work the first time)
 
