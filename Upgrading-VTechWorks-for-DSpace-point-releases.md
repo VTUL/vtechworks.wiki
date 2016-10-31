@@ -90,7 +90,7 @@ Get list of files in modules/
 cd dspace/modules
 find ./*/src -type f ! -name ".gitignore"
 ```
-Compare this list of files in modules/ to the first list of changes. Copy changes from the changed point release files into the respective files in modules/.
+Compare this list of files in modules/ to the first list of changes. If a file in the changed point release is the same as one in modules, copy changes from the changed point release files into the respective files in modules/.
 
 ## Package and test
 
