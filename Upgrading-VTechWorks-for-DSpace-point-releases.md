@@ -72,7 +72,7 @@ git log
 Get new_commit #
 
 ```
-git checkout add_5_4
+git checkout add_5_4_changes
 git log
 ```
 Get list of files that have changed
