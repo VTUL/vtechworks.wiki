@@ -61,7 +61,7 @@ This mean that one needs to do a comparison of all the new files to see which on
 
 The DSpace project doesn't have a theme called vtmirage2, which we created. We added it as an overlay, but the overlay adds to the project rather than replaces files. However, there may be files in our theme that will need to be merged with the files from the point release. And they may be in a slightly different directory.
 
-For example, in the DSpace 5.5 update, a file was changed in https://jira.duraspace.org/browse/DS-2893. That files, `dspace-xmlui-mirage2/src/main/webapp/styles/classic_mirage_color_scheme/_general.scss` is overlayed in our repository at `dspace/modules/xmlui-mirage2/src/main/webapp/themes/vtmirage2/styles/classic_mirage_color_scheme`. 
+For example, in the DSpace 5.5 update, a file was changed in https://jira.duraspace.org/browse/DS-2893. That file, `dspace-xmlui-mirage2/src/main/webapp/styles/classic_mirage_color_scheme/_general.scss` is overlayed in our repository at `dspace/modules/xmlui-mirage2/src/main/webapp/themes/vtmirage2/styles/classic_mirage_color_scheme`. 
 
 ### Check for files that have changed in latest point release
 Get old_commit #
