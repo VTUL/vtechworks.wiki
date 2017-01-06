@@ -5,6 +5,10 @@ These issues occur occasionally. Here are some suggestions for dealing with them
 More likely an issue with our server so submit a TeamDynamix request.  
 If it were an issue with CNRI, then notify them.
 
+### F5 Appliance cache
+
+This can cause problems, for instance the "expand" buttons which use javascript not working on the [communities list](https://vtechworks.pprd.lib.vt.edu/community-list) if the site has been down recently. The cached page will be served until it expires.
+
 ### Other resources
 
 [DSpace - Troubleshoot an error](https://wiki.duraspace.org/display/DSPACE/Troubleshoot+an+error)  
