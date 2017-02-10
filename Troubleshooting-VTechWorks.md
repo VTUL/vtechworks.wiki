@@ -9,6 +9,10 @@ If it were an issue with CNRI, then notify them.
 
 This can cause problems, for instance the "expand" buttons which use javascript not working on the [communities list](https://vtechworks.pprd.lib.vt.edu/community-list) if the site has been down recently. The cached page will be served until it expires.
 
+### Item seems to be not indexed
+
+Ask for reindexing (-f forced?) or make the item private, then make it public again.
+
 ### Other resources
 
 [DSpace - Troubleshoot an error](https://wiki.duraspace.org/display/DSPACE/Troubleshoot+an+error)  
