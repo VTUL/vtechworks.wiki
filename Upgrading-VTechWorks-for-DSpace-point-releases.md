@@ -77,7 +77,7 @@ git log
 ```
 Get list of files that have changed
 ```
-git diff --name-only old_commit new_commit
+git diff --name-only vt_5_x_dev add_5_4_changes
 ```
 In BBEdit, copy and past the list of files to remove pom.xml files from the list
 ```  
