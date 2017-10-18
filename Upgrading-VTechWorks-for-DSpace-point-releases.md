@@ -94,7 +94,7 @@ Compare this list of files in modules/ to the first list of changes. If a file i
 
 ## Package and test
 
-Follow the instructions in the [Making Changes on the Local Development Environment](https://github.com/VTUL/vtechworks/wiki/3.-Making-changes-on-the-local-development-environment) document for building DSpace and deploying it to your Local Development Environment.
+Follow the instructions in the [Making Changes on the Local Development Environment](https://github.com/VTUL/vtechworks/wiki/03.-Making-changes-on-the-local-development-environment) document for building DSpace and deploying it to your Local Development Environment.
 
 For ideas about what to test, you can look on [this page](https://github.com/VTUL/vtechworks/wiki/9.-Testing). Also pay attention to new features.
 
