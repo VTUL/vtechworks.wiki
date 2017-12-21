@@ -13,6 +13,10 @@ This can cause problems, for instance the "expand" buttons which use javascript 
 
 Ask for reindexing (-f forced?) or make the item private, then make it public again.
 
+### Log files
+most logs: `/dspace/log/`  
+Apache web logs: `/var/log/tomcat7` (see `ansible/roles/deploy/tasks/tomcat_setup.yml`)
+
 ### Other resources
 
 [DSpace - Troubleshoot an error](https://wiki.duraspace.org/display/DSPACE/Troubleshoot+an+error)  
