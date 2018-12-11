@@ -15,7 +15,7 @@ Ask for reindexing (-f forced?) or make the item private, then make it public ag
 
 ### Log files
 most logs: `/dspace/log/`  
-Apache web logs: `/var/log/tomcat7` (see `ansible/roles/deploy/tasks/tomcat_setup.yml`)
+Apache web logs: `/var/log/tomcat8` (see `ansible/roles/deploy/tasks/tomcat_setup.yml`)
 
 ### Other resources
 
