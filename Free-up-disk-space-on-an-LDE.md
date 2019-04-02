@@ -21,7 +21,7 @@ you may actually need to free some space as in the next steps.
 
 `sudo -u vtechworks rm -rf /dspace/log/*log*`
 
-### If needed remove extra log files
+### If needed, remove older log files
 `sudo -u vtechworks rm -rf /dspace/log/*log.2018*`
 
 `sudo -u vtechworks rm -rf /dspace/log/*log.2019-01*`
