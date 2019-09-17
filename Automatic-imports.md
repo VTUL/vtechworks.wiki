@@ -13,9 +13,9 @@ There are two scripts that import Electronic Theses and Dissertations into VTech
 * Script language: Python
 * Script location: 
 
-These processes are described in more detail in https://redmine.lib.vt.edu/projects/vtechworks-projects/wiki/ETDs_-_Theses_and_Dissertations_in_VTechWorks#1-ETD-workflow-from-Graduate-School-to-VTechWorks.
+These processes are described in more detail in https://code.vt.edu/digital-research-services/VTechWorks_Documentation/wikis/ETDs_-_Theses_and_Dissertations_in_VTechWorks.
 
-#### BioMed Central via SWORD
+#### Journal deposits via SWORD
 
-BioMed Central currently only supports SWORD 1.3. We therefore have both SWORD 1.3 and SWORD 2.x installed as Tomcat webapps.
+These processes are described in more detail in https://code.vt.edu/digital-research-services/VTechWorks_Documentation/wikis/sword.
 
